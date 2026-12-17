@@ -1,0 +1,9 @@
+# generated at run time (the reference outputs are kept in reference_results/)
+/cache/
+/figures/
+/results/
+/data/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc

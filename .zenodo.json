@@ -1,0 +1,12 @@
+{
+  "title": "Region-wise observer and distilled neural monitor for Markov-switching cyber-physical systems: companion code",
+  "upload_type": "software",
+  "description": "Reproducible pipeline (Python) that goes from a Markov-switching mathematical model and a region-wise polynomial observer with Riccati gain, through calibrated detectors and label-free distillation into an MLP, to identification, calibration and test on the public HAI 21.03 dataset. Generates every figure, table and numeric macro of the associated article.",
+  "creators": [
+    {"name": "El Othmani, Oussama", "orcid": "0009-0000-4229-1422", "affiliation": "Military Academy of Tunis, Nabeul, Tunisia; Centre de Recherches Militaires, L'Aouina, Tunisia"},
+    {"name": "Belhaj Amor, Fatma", "affiliation": "Military Academy of Tunis, Nabeul, Tunisia; Centre de Recherches Militaires, L'Aouina, Tunisia"}
+  ],
+  "license": "MIT",
+  "keywords": ["cyber-physical systems", "attack detection", "Markov jump systems", "knowledge distillation", "industrial control systems", "reproducibility"],
+  "access_right": "open"
+}

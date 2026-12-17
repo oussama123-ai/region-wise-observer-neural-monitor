@@ -1,0 +1,13 @@
+\begin{tabular}{lccccc}
+\toprule
+Scenario & Model OR & Learning & Hybrid $\alpha$ & Hybrid $\alpha/2$ & AUC (inn./EKF/learn.) \\
+\midrule
+Sinusoid & 38/38 & 38/38 & 38/38 & 38/38 & 1.00 / 1.00 / 1.00 \\
+Bias & 38/38 & 38/38 & 38/38 & 38/38 & 1.00 / 1.00 / 1.00 \\
+Ramp & 38/38 & 9/38 & 38/38 & 38/38 & 0.87 / 1.00 / 0.71 \\
+State-matched & 0/32 & 1/32 & 1/32 & 1/32 & 0.36 / 0.52 / 0.42 \\
+Brute force & 38/38 & 38/38 & 38/38 & 38/38 & 0.28 / 0.44 / 0.99 \\
+Timing & 38/38 & 38/38 & 38/38 & 38/38 & 0.28 / 0.44 / 1.00 \\
+Nominal (false alarms) & 3/91 & 5/91 & 7/91 & 4/91 & -- \\
+\bottomrule
+\end{tabular}

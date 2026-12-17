@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Region-wise observer and distilled neural monitor for Markov-switching cyber-physical systems: companion code"
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/oussama123-ai/region-wise-observer-neural-monitor"
+authors:
+  - family-names: "El Othmani"
+    given-names: "Oussama"
+    orcid: "https://orcid.org/0009-0000-4229-1422"
+    affiliation: "Military Academy of Tunis, Foundouk Jedid, Nabeul, Tunisia; Science and Technology for Defense Laboratory, Centre de Recherches Militaires, L'Aouina, Tunisia"
+  - family-names: "Belhaj Amor"
+    given-names: "Fatma"
+    affiliation: "Military Academy of Tunis, Foundouk Jedid, Nabeul, Tunisia; Science and Technology for Defense Laboratory, Centre de Recherches Militaires, L'Aouina, Tunisia"
+keywords:
+  - cyber-physical systems
+  - attack detection
+  - Markov jump systems
+  - knowledge distillation
+  - industrial control systems
+abstract: "Reproducible pipeline from a Markov-switching mathematical model and a region-wise polynomial observer, through label-free distillation into a neural network, to validation on the public HAI 21.03 dataset."

@@ -1,0 +1,14 @@
+\begin{tabular}{lccccccc}
+\toprule
+Detector & FA & Sinusoid & Bias & Ramp & State-matched & Brute force & Timing \\
+\midrule
+Innovation $|r_1|$ & 0.03 & 1.00 & 1.00 & 0.16 & 0.03 & 0.03 & 0.03 \\
+CUSUM$(r_1)$ & 0.05 & 1.00 & 1.00 & 0.42 & 0.00 & 0.00 & 0.00 \\
+EKF $\chi^2$ & 0.03 & 1.00 & 1.00 & 1.00 & 0.03 & 0.00 & 0.00 \\
+CUSUM(EKF) & 0.03 & 1.00 & 1.00 & 1.00 & 0.03 & 0.00 & 0.00 \\
+Counter $r_{bf}$ & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 & 0.00 \\
+Timing $r_{temp}$ & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 \\
+OR (per-monitor $\alpha$) & 0.12 & 1.00 & 1.00 & 1.00 & 0.06 & 1.00 & 1.00 \\
+OR (joint $\alpha$) & 0.03 & 1.00 & 1.00 & 1.00 & 0.00 & 1.00 & 1.00 \\
+\bottomrule
+\end{tabular}
